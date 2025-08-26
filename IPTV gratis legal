@@ -1,0 +1,34 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1d/TV_Cultura_logo_2020.png",TV Cultura
+https://playout.cultura.rs.gov.br/tvcultura/smil:tvcultura.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_da_TV_Brasil_2019.png/320px-Logo_da_TV_Brasil_2019.png",TV Brasil
+https://tvbrasil.ebc.com.br/ao-vivo.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/SBT_logo_2014.svg/320px-SBT_logo_2014.svg.png",SBT (SP)
+https://playout.cdn.sbt.com.br/live-origin/sbt.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/TV_Band_logo_2018.svg/320px-TV_Band_logo_2018.svg.png",Band (SP)
+https://playout.cdn.uol.com.br/band/band-live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.redetv.com.br/assets/images/logo.png",RedeTV!
+https://evpp.mm.uol.com.br/redetv1/redetv1/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/TV_Aparecida_logo_2019.png/320px-TV_Aparecida_logo_2019.png",TV Aparecida
+https://aovivo.a12.com/tvaparecida/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.futura.org.br/wp-content/themes/futura/assets/images/logo.png",Canal Futura
+https://futura-play.secure.footprint.net/futura-channel/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.camara.leg.br/tema/img/logo-camara.png",TV Câmara
+https://stream3.camara.leg.br/tv1/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://www12.senado.leg.br/tv/imagens/logo-tvsenado.png",TV Senado
+https://stream.senado.leg.br/tv1/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.justica.gov.br/justica/images/logo-tv-justica.png",TV Justiça
+https://streaming3.jus.br/live-origin/tvjustica/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Red_Bull_TV_Logo.svg/320px-Red_Bull_TV_Logo.svg.png",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
